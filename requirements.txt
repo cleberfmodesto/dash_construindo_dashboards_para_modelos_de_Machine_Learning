@@ -1,0 +1,12 @@
+dash
+dash-bootstrap-components
+ipykernel
+joblib
+matplotlib
+numpy
+pandas
+plotly
+scikit-learn
+seaborn
+ucimlrepo
+xgboost
